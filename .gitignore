@@ -1,0 +1,36 @@
+# ─── Compiled / build artifacts ───────────────────────────────────
+*.exe
+*.o
+*.obj
+*.a
+*.dll
+
+# ─── Runtime data files (auto-created on first run) ────────────────
+Account.bin
+Transaction.bin
+Loans.bin
+Bank.bin
+Account_tmp.bin
+
+# ─── Runtime-generated folders ─────────────────────────────────────
+accounts/
+backup/
+
+# ─── Code::Blocks IDE files ────────────────────────────────────────
+*.depend
+*.layout
+*.cbp
+
+# ─── Windows OS clutter ────────────────────────────────────────────
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# ─── Editor noise ──────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
